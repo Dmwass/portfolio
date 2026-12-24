@@ -42,13 +42,13 @@ export function Footer() {
               Turning messy data into clear decisions — one good question at a
               time.
             </p>
-            <a
-              href="mailto:hello@danielmwai.com"
-              className="mt-4 inline-flex items-center gap-2 text-[0.81rem] text-cream/65 transition-colors hover:text-lime"
-            >
-              <Mail size={14} className="text-cream/35" />
-              dmuriithi851@gmail.com
-            </a>
+           <a
+  href="mailto:dmuriithi851@gmail.com"
+  className="mt-4 inline-flex items-center gap-2 text-[0.81rem] text-cream/65 transition-colors hover:text-lime"
+>
+  <Mail size={14} className="text-cream/35" />
+  dmuriithi851@gmail.com
+</a>
           </div>
 
           <div className="md:col-span-4">
